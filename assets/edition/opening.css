@@ -1,0 +1,91 @@
+.an-opening{--paper:#f5f1e8;--dark:#181914;--ink:#25241d;--line:#bd9d754d;--gold:#83603d;--serif:"Songti SC","Noto Serif CJK SC",STSong,SimSun,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+.an-opening figure{margin:0}
+.an-opening h1,.an-opening h2{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0;letter-spacing:.035em;text-wrap:balance}
+.an-opening .anp-label{letter-spacing:.19em;font-size:13px;text-transform:uppercase;font-weight:500;color:var(--gold);margin:0 0 15px}
+.an-opening .anp-quiet{display:inline-flex;align-items:center;gap:8px;min-height:43px;padding:4px 0;border:0;border-bottom:1px solid currentColor;background:none;color:inherit;font-size:14px;letter-spacing:.06em}
+.an-opening .anp-hero,.an-opening .anp-ritual{isolation:isolate;position:relative;background:var(--dark);color:#fffaef;overflow:hidden}
+.an-opening .anp-hero{display:flex;min-height:calc(100svh - 66px);align-items:center;padding:clamp(75px,16vh,180px) 7.7vw clamp(85px,15vh,150px)}
+.an-opening .anp-hero-art,.an-opening .anp-ritual figure{position:absolute;inset:0;z-index:-2}
+.an-opening .anp-hero-art img{width:72%;margin-left:auto;object-position:56% 59%}
+.an-opening .anp-hero::after,.an-opening .anp-ritual::after{position:absolute;inset:0;z-index:-1;content:"";pointer-events:none}
+.an-opening .anp-hero::after{background:linear-gradient(90deg,#181914 0%,#181914f5 25%,#18191468 51%,#18191405 74%),linear-gradient(0deg,#18191464,transparent 28%)}
+.an-opening .anp-hero-copy{width:min(100%,680px)}
+.an-opening .anp-hero h1{font-size:clamp(3.7rem,8.4vw,8rem)}
+.an-opening .anp-hero .anp-label,.an-opening .anp-ritual .anp-label{color:#e8c99e}
+.an-opening .anp-intro{color:#f4e5cf;margin:20px 0 23px;font-size:clamp(1.01rem,1.62vw,1.2rem)}
+.an-opening .anp-thread{position:absolute;bottom:21px;left:7.7vw;height:30px;width:1px;background:#b9996e}
+.an-opening .anp-wood,.an-opening .anp-craft{display:grid;align-items:center;grid-template-columns:.79fr 1.21fr;max-width:1600px;margin:0 auto;gap:clamp(27px,7vw,113px);padding:clamp(70px,10vw,145px) 7.7vw}
+.an-opening .anp-copy h2{font-size:clamp(2.6rem,5.1vw,5.45rem)}
+.an-opening .anp-copy p:not(.anp-label){max-width:32em;color:#5a5446;margin:17px 0}
+.an-opening .anp-grain-frame{overflow:hidden;background:#4c392b;aspect-ratio:1.17}
+.an-opening .anp-grain img{transform:scale(var(--zoom,1)) translate3d(0,var(--move,0px),0)}
+.an-opening .anp-grain.anp-depth-on img{will-change:transform}
+.an-opening .anp-craft{border-top:1px solid var(--line);grid-template-columns:1.19fr .81fr}
+.an-opening .anp-craft img{aspect-ratio:1.25}
+.an-opening .anp-ritual{min-height:530px;display:grid;align-items:end;padding:64px 7.7vw 69px}
+.an-opening .anp-ritual figure img{object-position:59% 55%}
+.an-opening .anp-ritual::after{background:linear-gradient(90deg,#191711bc,transparent 73%),linear-gradient(0deg,#191711b6,transparent 74%)}
+.an-opening .anp-ritual .anp-copy p:not(.anp-label){color:#f6ecda}
+.an-opening .dialog-head .anp-label{margin-bottom:5px}
+@media(max-width:720px){.an-opening .anp-hero{min-height:calc(100svh - 58px);align-items:flex-start;padding:clamp(37px,8svh,72px) 6vw 53svh}
+.an-opening .anp-hero-art img{width:100%;object-position:51% 66%}
+.an-opening .anp-hero::after{background:linear-gradient(180deg,#171813f5 0%,#181914ae 27%,#18191416 50%,transparent 81%,#1819144a)}
+.an-opening .anp-hero h1{font-size:clamp(2.55rem,11.1vw,4.5rem)}
+html:lang(zh) .an-opening .anp-hero h1{font-size:clamp(2.7rem,12.2vw,4.5rem)}
+html:lang(zh) .an-opening .anp-hero h1 br{display:none}
+.an-opening .anp-hero .anp-label{margin-bottom:9px;font-size:11px}
+.an-opening .anp-intro{margin:10px 0 8px}
+.an-opening .anp-thread{bottom:17px;height:21px;left:6vw}
+.an-opening .anp-wood,.an-opening .anp-craft{display:flex;flex-direction:column;align-items:stretch;gap:27px;padding:64px 6vw}
+.an-opening .anp-craft .anp-copy{order:-1}
+.an-opening .anp-copy h2{font-size:clamp(2.38rem,9.2vw,3.7rem)}
+.an-opening .anp-copy p:not(.anp-label){margin:12px 0}
+.an-opening .anp-ritual{min-height:460px;padding:45px 6vw}
+.an-opening .anp-ritual figure img{object-position:54% 58%}
+.an-opening .anp-ritual::after{background:linear-gradient(0deg,#191711e8,transparent 80%)}
+.an-opening .anp-label{margin-bottom:10px}}
+@media(max-width:350px){}
+@media(prefers-reduced-motion:reduce){.an-opening .anp-grain img{transform:none}}
+@media(max-width:720px){}
+.an-opening .anp-hero-art .anp-smoke-loop{position:absolute;inset:0 0 0 auto;width:72%;height:100%;object-fit:cover;object-position:56% 59%;opacity:0;pointer-events:none}
+.an-opening .anp-hero-art .anp-smoke-loop.anp-is-playing{opacity:1}
+@media(max-width:720px){.an-opening .anp-hero-art .anp-smoke-loop{width:100%;object-position:51% 66%}}
+@media(max-width:380px){html:lang(ru) .an-opening .anp-hero h1{font-size:clamp(2.2rem,10.5vw,2.6rem)}}
+@media(prefers-reduced-motion:reduce){.an-opening .anp-hero-art .anp-smoke-loop{display:none}}
+.an-opening .anp-thread span{display:none}
+@media(prefers-reduced-motion:no-preference){.an-opening .anp-hero-run.anp-scroll-film{height:151svh;min-height:890px}
+.an-opening .anp-scroll-film .anp-hero{position:sticky;top:66px}
+.an-opening .anp-scroll-film .anp-hero-art{transform:translate3d(var(--film-x,0px),var(--film-y,0px),0) scale(var(--film-scale,1));transform-origin:58% 65%}
+.an-opening .anp-scroll-film .anp-hero-copy{transform:translate3d(0,var(--film-copy,0px),0);opacity:var(--film-ink,1)}
+.an-opening .anp-scroll-film .anp-hero-copy:focus-within{opacity:1}
+.an-opening .anp-scroll-film .anp-thread{opacity:var(--film-cue,1);width:auto;height:auto;background:none;border-left:1px solid #c9a77c;padding-left:10px}
+.an-opening .anp-scroll-film .anp-thread span{display:block;color:#f4e6d1;font-size:11px;letter-spacing:.09em}
+@media(max-width:720px){.an-opening .anp-hero-run.anp-scroll-film{height:151svh;min-height:0}
+.an-opening .anp-scroll-film .anp-hero{top:58px;min-height:calc(100svh - 58px);padding-bottom:42svh}
+.an-opening .anp-scroll-film .anp-hero-art{transform-origin:52% 70%}
+.an-opening .anp-scroll-film .anp-thread{bottom:20px}}
+@media(max-height:500px) and (orientation:landscape){.an-opening .anp-hero-run.anp-scroll-film{height:auto;min-height:0}
+.an-opening .anp-scroll-film .anp-hero{position:relative;top:0}
+.an-opening .anp-scroll-film .anp-hero-art,.an-opening .anp-scroll-film .anp-hero-copy{transform:none;opacity:1}}}
+.an-opening{font-family:system-ui,sans-serif;background:#f5f1e8;margin:0}
+.an-opening img,.an-opening video{display:block}
+.an-opening img{width:100%;height:100%;object-fit:cover}
+.an-opening a{text-decoration:none;color:inherit}
+.an-opening .anp-hero-art{margin:0;overflow:hidden;isolation:isolate}
+.an-opening #intro-wood,.an-opening #intro-craft,.an-opening #intro-ritual{scroll-margin-top:74px}
+.an-opening .anp-hero-copy{max-width:760px}
+.an-opening .anp-hero .anp-quiet,.an-opening .anp-ritual .anp-quiet{color:#f7eada}
+.an-opening .anp-hero{color:#f9f3e9}
+.an-opening .anp-wood,.an-opening .anp-craft{box-sizing:border-box}
+.an-opening .anp-ritual h2{color:#fff8eb}
+.an-opening .anp-hero .anp-intro{color:#f4e5cf}
+.an-opening figure{margin:0}
+.lang .an-language{padding:8px 5px;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:13px;white-space:nowrap}
+.lang .an-language[aria-current=page]{border-bottom:1px solid currentColor}
+.an-opening .anp-grain-frame img{aspect-ratio:auto}
+.an-opening .anp-thread span{font-family:system-ui,sans-serif}
+@media(max-width:760px){.an-sound[data-collapsed=true]{right:max(12px,env(safe-area-inset-right));transform:none}.lang .an-language{padding:6px 3px;font-size:12px}}
+@media(max-width:390px){.lang .an-language{padding-inline:2px}.brand small{display:none}}
+.an-opening .an-image-note{position:absolute;bottom:9px;right:8px;color:#f2e4d7;font:11px/1.5 system-ui,sans-serif;background:#1a1813a8;padding:3px 6px;z-index:2}
+
+@media(max-width:760px){.an-opening .an-image-note{right:65px}}
