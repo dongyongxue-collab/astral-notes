@@ -1,0 +1,15 @@
+.an-opening #intro-ritual{--ritual-bg:#1d1b17;background:var(--ritual-bg);grid-template-columns:minmax(0,1fr) minmax(0,1.82fr);min-height:0;align-items:center;gap:clamp(10px,2vw,38px);padding:0 0 0 7.7vw}
+.an-opening #intro-ritual::after{display:none}
+.an-opening #intro-ritual .anp-copy{grid-column:1;grid-row:1;padding:48px 0}
+.an-opening #intro-ritual .anp-copy h2{font-size:clamp(2.1rem,3.65vw,4.6rem)}
+.an-opening #intro-ritual .anp-ritual-media{position:relative;inset:auto;z-index:auto;grid-column:2;grid-row:1;aspect-ratio:4/3;width:100%;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%)}
+.an-opening #intro-ritual .anp-ritual-media img,.an-opening #intro-ritual .anp-ritual-motion{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.an-opening #intro-ritual .anp-ritual-motion{position:absolute;inset:0;opacity:0;pointer-events:none}
+.an-opening #intro-ritual .anp-ritual-motion.anp-is-playing{opacity:1}
+@media(max-width:720px){
+ .an-opening #intro-ritual{display:block;padding:0}
+ .an-opening #intro-ritual .anp-ritual-media{mask-image:none}
+ .an-opening #intro-ritual .anp-copy{padding:30px 6vw 44px}
+ .an-opening #intro-ritual .anp-copy h2{font-size:clamp(2rem,8.7vw,3.7rem)}
+}
+@media(prefers-reduced-motion:reduce){.an-opening #intro-ritual .anp-ritual-motion{display:none}}
