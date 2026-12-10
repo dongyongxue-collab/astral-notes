@@ -13,3 +13,19 @@
  .an-opening #intro-ritual .anp-copy h2{font-size:clamp(2rem,8.7vw,3.7rem)}
 }
 @media(prefers-reduced-motion:reduce){.an-opening #intro-ritual .anp-ritual-motion{display:none}}
+
+/* Show the full still life at a quieter scale, without re-cropping the smoke. */
+.an-opening #intro-ritual .anp-ritual-media{
+  width:84%; justify-self:center;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 94%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 94%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 94%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 94%,transparent);
+  mask-composite:intersect;
+}
+@media(min-width:721px){
+  .an-opening #intro-ritual{padding-block:clamp(25px,3.35vw,72px)}
+}
+@media(max-width:720px){
+  .an-opening #intro-ritual{padding-top:clamp(14px,4vw,30px)}
+  .an-opening #intro-ritual .anp-ritual-media{margin-inline:auto}
+}
