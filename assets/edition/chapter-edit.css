@@ -1,0 +1,22 @@
+/* Keep the opening cinematic; read the later chapters at an editorial scale. */
+main > .an-chapter-brief.section { padding-block:clamp(48px,6vw,96px) }
+main > .an-chapter-brief.section h2 { font-size:clamp(29px,4.2vw,56px); margin-bottom:14px }
+main > #material.an-chapter-brief { grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:clamp(24px,6.5vw,94px); border-top:1px solid var(--line) }
+main > #material.an-chapter-brief .visual { aspect-ratio:3/2 }
+main > #ritual.an-chapter-brief { grid-template-columns:minmax(0,1fr) minmax(0,2.2fr); gap:clamp(20px,5vw,72px) }
+main > #ritual.an-chapter-brief .visual { aspect-ratio:3/2 }
+main > #craft .an-chapter-lead { margin-bottom:24px }
+.an-method { border-top:1px solid var(--line); border-bottom:1px solid var(--line); max-width:100% }
+.an-method > summary { list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:53px; padding:10px 2px; color:var(--ink,#24251f); font-weight:500 }
+.an-method > summary::-webkit-details-marker { display:none }
+.an-method > summary::after { content:"+"; flex:none; font:400 22px/1 var(--serif); color:#806844 }
+.an-method[open] > summary::after { content:"−" }
+.an-method-body { padding:10px 0 25px }
+.an-method-body .visual.samples { min-height:0; aspect-ratio:3/1; margin:14px 0 25px }
+.an-method-body .steps { margin-top:8px }
+@media(max-width:860px){
+ main > .an-chapter-brief.section { padding-block:44px }
+ main > #material.an-chapter-brief, main > #ritual.an-chapter-brief { grid-template-columns:1fr; gap:16px }
+ main > #ritual.an-chapter-brief .visual { max-width:16rem; grid-row:2 }
+ .an-method-body .visual.samples { aspect-ratio:16/9 }
+}
