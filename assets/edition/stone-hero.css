@@ -1,0 +1,10 @@
+/* Portrait artwork: motion and static fallback share the same framing. */
+.an-opening .anp-hero-art>img,.an-opening .anp-hero-art>.anp-smoke-loop{object-fit:contain;object-position:75% 100%;width:78%}
+.an-opening .anp-hero::after{background:linear-gradient(90deg,#181914 0%,#181914f5 25%,#18191465 49%,transparent 73%),linear-gradient(0deg,#18191470,transparent 17%)}
+@media(max-width:720px){
+ .an-opening .anp-hero-art>img,.an-opening .anp-hero-art>.anp-smoke-loop{width:100%;object-position:50% 100%}
+ .an-opening .anp-hero::after{background:linear-gradient(180deg,#181914 0%,#181914ee 20%,#18191437 46%,transparent 77%,#18191424)}
+}
+@media(max-width:720px){
+ .an-opening .anp-hero-art>img,.an-opening .anp-hero-art>.anp-smoke-loop{position:absolute;inset:auto 0 0;width:100%;height:auto;aspect-ratio:3/4;-webkit-mask-image:linear-gradient(180deg,transparent,#000 14%);mask-image:linear-gradient(180deg,transparent,#000 14%)}
+}
