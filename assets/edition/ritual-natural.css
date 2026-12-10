@@ -4,6 +4,6 @@
 .an-opening #intro-ritual .anp-ritual-media{mask-composite:add;-webkit-mask-composite:source-over}
 
 /* Crop only the rendered floor fade; preserve the smoke and side breathing room. */
-.an-opening #intro-ritual .anp-ritual-media{aspect-ratio:1144/789}
+.an-opening #intro-ritual .anp-ritual-media{aspect-ratio:890/512}
 .an-opening #intro-ritual .anp-ritual-media img,
-.an-opening #intro-ritual .anp-ritual-media .anp-ritual-motion{object-fit:cover;object-position:center top}
+.an-opening #intro-ritual .anp-ritual-media .anp-ritual-motion{object-fit:contain;object-position:center}
