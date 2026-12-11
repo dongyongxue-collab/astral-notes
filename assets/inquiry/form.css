@@ -1,0 +1,25 @@
+.an-request{max-width:630px;margin:27px auto 0;text-align:left}
+.an-request>summary{display:table;margin:auto;list-style:none;cursor:pointer;border:1px solid #9a835c;padding:11px 18px;font-weight:600;letter-spacing:.03em;background:#f8f5ef;color:#302c24}
+.an-request>summary::-webkit-details-marker{display:none}
+.an-request>summary::after{content:"＋";margin-left:1.2em;color:#655031}
+.an-request[open]>summary::after{content:"−"}
+.an-request>summary:hover{background:#ece5d7}
+.an-form{box-sizing:border-box;margin:16px auto 0;padding:clamp(16px,4vw,32px);border:1px solid #d5c9b8;background:#faf8f2;color:#302c24}
+.an-form p{margin:0 0 15px;max-width:none}
+.an-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}
+.an-field{display:grid;gap:4px;min-width:0;font-size:14px}
+.an-field small{font-weight:400;color:#625944}
+.an-wide{grid-column:1/-1}
+.an-field input,.an-field textarea{box-sizing:border-box;background:#fffefa;color:#29251f;border:1px solid #bfb29d;border-radius:0;width:100%;min-height:44px;font:inherit;font-size:16px;padding:9px 10px}
+.an-field textarea{min-height:108px;resize:vertical}
+.an-field :is(input,textarea):focus-visible{outline:2px solid #856e44;outline-offset:2px}
+.an-form button{background:#2b2b24;border:1px solid #2b2b24;color:#fcf8ee;padding:9px 17px;min-height:44px}
+.an-form button:disabled{opacity:.55;cursor:not-allowed}
+.an-form .an-disclosure{margin:14px 0;font-size:13px;color:#5e5547;line-height:1.55}
+.an-form a{text-decoration:underline;text-underline-offset:3px}
+.an-form [role="status"]{margin:10px 0 0}
+@media(max-width:530px){.an-fields{grid-template-columns:1fr}}
+.an-request [hidden]{display:none!important}
+.an-field select{box-sizing:border-box;width:100%;min-height:46px;padding:9px 11px;border:1px solid #bfb29d;border-radius:0;background:#fffefa;color:#29251f;font-family:inherit;font-size:16px}
+.an-branch{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;background:#f2ede2;border-inline-start:2px solid #9a835c}
+@media(max-width:530px){.an-branch{grid-template-columns:1fr}}
