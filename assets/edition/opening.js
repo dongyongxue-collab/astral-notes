@@ -1,4 +1,4 @@
-(()=>{const g=document.querySelector('.anp-grain'),r=matchMedia('(prefers-reduced-motion: reduce)');let frame=0,on=false;
+(()=>{const g=document.querySelector('.anp-grain'),r=matchMedia('(prefers-reduced-motion: reduce)');if(!g)return;let frame=0,on=false;
 function show(){frame=0;if(r.matches||!on){g.classList.remove('anp-depth-on');g.removeAttribute('style');return}const p=Math.max(0,Math.min(1,(innerHeight*.88-g.getBoundingClientRect().top)/(innerHeight*.8)));g.classList.add('anp-depth-on');g.style.setProperty('--zoom',(1.03+p*.22).toFixed(3));g.style.setProperty('--move',(-p*6).toFixed(2)+'px')}
 function queue(){if(!frame)frame=requestAnimationFrame(show)}if('IntersectionObserver'in window){new IntersectionObserver(e=>{on=e[0].isIntersecting;queue()}).observe(g);addEventListener('scroll',()=>{if(on)queue()},{passive:true});addEventListener('resize',queue,{passive:true});r.addEventListener?.('change',queue)}
 })();
