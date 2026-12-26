@@ -3,7 +3,7 @@
  document.documentElement.lang=lang==='zh'?'zh-CN':lang;
  document.querySelectorAll('[data-l]').forEach(el=>el.hidden=el.dataset.l!==lang);
  document.querySelectorAll('.an-p-languages a').forEach(a=>a.setAttribute('aria-current',String(a.dataset.lang===lang)));
- document.querySelectorAll('[data-translate-link]').forEach(a=>{a.href=a.dataset['link'+lang.toUpperCase()]});
+ document.querySelectorAll('[data-translate-link]').forEach(a=>{a.href=a.dataset['link'+lang]});
  const title=document.querySelector('h1 [data-l="'+lang+'"]');if(title)document.title=title.textContent+' | ASTRAL NOTES';
  const thumb=[...document.querySelectorAll('.an-p-thumb')],main=document.querySelector('.an-p-main img'),caption=document.querySelector('.an-p-caption'),dialog=document.querySelector('.an-p-zoom'),zoom=dialog.querySelector('img');let index=0,startX=null,swiped=false;
  const labels={zh:['商品主图','包装与线香','香材档案','三段香韵','手工工艺','规格与配方'],en:['Product image','Packaging and incense','Material profile','Three fragrance notes','Craft','Specifications'],ru:['Изображение продукта','Упаковка и палочки','Материалы','Три ноты аромата','Изготовление','Характеристики']};
