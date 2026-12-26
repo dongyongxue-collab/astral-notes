@@ -58,3 +58,41 @@
 .an-p-close{position:absolute;right:9px;top:9px;background:rgba(20,20,20,.8);color:#fff;border:1px solid #888;border-radius:50%;width:39px;height:39px;font-size:23px;line-height:1;cursor:pointer}
 .an-product button:focus-visible,.an-product a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 @media(max-width:760px){.an-p-head{width:calc(100% - 32px);min-height:66px}.an-p-brand img{width:32px;height:32px}.an-p-brand{font-size:12px;gap:7px}.an-p-wrap{width:calc(100% - 32px);margin-top:23px}.an-p-layout{display:block}.an-p-copy{padding-top:30px}.an-p-copy h1{font-size:46px}.an-p-details{grid-template-columns:1fr;gap:26px;margin-top:35px}.an-p-arrow{width:35px;height:35px}.an-p-thumbs{gap:5px}.an-p-sub{font-size:17px}.an-p-languages{gap:8px}}
+
+/* Mobile layout reset — preserve original aspect ratios on every screen. */
+#incense.an-launch{box-sizing:border-box;width:100%;min-width:0;}
+#incense .launch-grid{min-width:0;width:100%;max-width:100%;}
+#incense .launch-card{min-width:0;max-width:100%;display:block;}
+#incense .launch-card .launch-media{position:relative;display:block;width:100%;height:auto;min-height:0;max-width:100%;aspect-ratio:1/1;overflow:hidden;margin:0;}
+#incense .launch-card .launch-media>img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:100%;max-height:100%;object-fit:contain;object-position:center;}
+.an-product .an-p-gallery,.an-product .an-p-copy{min-width:0;max-width:100%}
+.an-product .an-p-view{display:block;position:relative;width:100%;height:auto;aspect-ratio:1/1;max-width:100%;min-height:0;overflow:hidden}
+.an-product .an-p-main{position:absolute;inset:0;width:100%;height:100%;min-height:0;min-width:0;display:block;padding:0;appearance:none;-webkit-appearance:none;}
+.an-product .an-p-main img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.an-product .an-p-thumbs{min-width:0;width:100%;max-width:100%;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
+.an-product .an-p-thumb{position:relative;aspect-ratio:1/1;width:100%;height:auto;min-width:0;min-height:0;overflow:hidden;padding:0;border:1px solid transparent;appearance:none;-webkit-appearance:none}
+.an-product .an-p-thumb img{position:absolute;inset:2px;display:block;width:calc(100% - 4px)!important;height:calc(100% - 4px)!important;max-width:none;max-height:none;object-fit:contain;object-position:center}
+.an-product .an-p-thumb[aria-selected=true]{border-color:var(--gold)}
+.an-product .an-p-zoom img{width:100%;height:auto;max-width:100%;max-height:87vh;object-fit:contain}
+.an-product .an-p-details dl div{grid-template-columns:minmax(80px,.42fr) minmax(0,1fr);overflow-wrap:anywhere}
+@media(max-width:760px){
+ #incense.an-launch{padding:48px 6vw 58px;margin:0 auto;scroll-margin-top:74px}
+ #incense.an-launch h2{font-size:clamp(28px,8vw,40px);line-height:1.25;letter-spacing:-.02em;margin:12px 0}
+ #incense.an-launch .launch-intro{font-size:14px;line-height:1.75;margin:0}
+ #incense .launch-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;overflow:visible;scroll-snap-type:none;margin:24px 0 0;padding:0}
+ #incense .launch-card{width:100%;scroll-snap-align:none}
+ #incense .launch-card .launch-title{font-size:26px;line-height:1.2;margin:13px 0 3px}
+ #incense .launch-card .launch-type{font-size:14px;line-height:1.55}
+ #incense .launch-card .launch-link{margin-top:8px;font-size:13px}
+ #incense .launch-note{margin:22px 0 0}
+ .an-product .an-p-wrap,.an-product .an-p-head{width:calc(100% - 32px);max-width:100%}
+ .an-product .an-p-layout{display:block;width:100%;min-width:0}
+ .an-product .an-p-back{margin-bottom:17px}
+ .an-product .an-p-thumbs{gap:5px}
+ .an-product .an-p-caption{margin:8px 0;font-size:11px}
+ .an-product .an-p-copy{padding-top:28px;padding-bottom:0}
+ .an-product .an-p-copy h1{font-size:clamp(37px,11vw,46px)}
+ .an-product .an-p-summary{margin:14px 0 20px}
+ .an-product .an-p-details{padding-top:26px;margin-top:35px}
+ .an-product .an-p-details dl div{gap:10px}
+}
