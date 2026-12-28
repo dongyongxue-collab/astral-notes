@@ -137,3 +137,18 @@ html:lang(zh) .an-sanctuary main .section h2,html:lang(zh) .an-sanctuary main .s
 .an-product .an-p-arrow{background:#28241ed9;border-color:#f2e4d47d}
 .an-product .an-p-thumb[aria-selected=true]{border-color:#8c704a}
 .an-product .an-p-foot{background:#e9e1d3;color:#51493f;padding-block:26px}
+
+/* The phone's landscape view is also an editorial grid, not staggered or letterboxed. */
+.an-sanctuary #material .an-process-card:nth-child(2){margin-top:0}
+.an-sanctuary #material .an-process-grid{align-items:start}
+.an-sanctuary #objects .grid article .object-photo{display:block;width:100%;height:auto!important;aspect-ratio:4/3;object-fit:cover!important;object-position:center;background:transparent}
+.an-sanctuary #objects .grid article>a{display:block}
+@media(orientation:landscape) and (max-height:500px){
+ .an-sanctuary #material .an-process-grid{gap:clamp(18px,3vw,38px)}
+ .an-sanctuary #material .an-compact-photo{aspect-ratio:3/2}
+ .an-sanctuary .an-sound{top:auto;bottom:max(9px,env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right));transform:none;flex-direction:row;gap:0;padding:3px 5px;max-width:calc(100vw - 30px)}
+ .an-sanctuary .an-sound .an-tracks{flex-direction:row;gap:0}
+ .an-sanctuary .an-sound button{width:40px;height:40px}
+ .an-sanctuary .an-sound .an-pause{border-top:0;border-left:1px solid #967c5550;border-radius:0 20px 20px 0}
+ .an-sanctuary .an-sound .an-status{right:0;top:auto;bottom:calc(100% + 8px);transform:none}
+}
