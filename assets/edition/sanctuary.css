@@ -152,3 +152,97 @@ html:lang(zh) .an-sanctuary main .section h2,html:lang(zh) .an-sanctuary main .s
  .an-sanctuary .an-sound .an-pause{border-top:0;border-left:1px solid #967c5550;border-radius:0 20px 20px 0}
  .an-sanctuary .an-sound .an-status{right:0;top:auto;bottom:calc(100% + 8px);transform:none}
 }
+
+/* Compact landscape is its own layout. On a rotated phone, no portrait stacks,
+   mismatched image boxes, oversized section spacing, or overlapping controls. */
+@media (orientation:landscape) and (max-height:540px) and (min-width:600px) and (max-width:1100px){
+ .an-sanctuary{--an-land-pad:max(5.5vw,env(safe-area-inset-left),env(safe-area-inset-right));--an-land-gap:clamp(12px,2.5vw,30px)}
+ .an-sanctuary header{padding:5px var(--an-land-pad);min-height:52px;gap:12px}
+ .an-sanctuary header .brand .gx-icon{width:30px;height:30px}
+ .an-sanctuary header .brand-lockup b{font-size:15px;letter-spacing:.08em}
+ .an-sanctuary header .brand-lockup small{font-size:8px}
+ .an-sanctuary header .mobile summary,.an-sanctuary header .lang a{min-height:44px}
+ .an-sanctuary header .mobile .panel{padding:14px var(--an-land-pad);gap:10px 20px;max-height:calc(100svh - 60px);overflow-y:auto}
+ .an-sanctuary main>.section,.an-sanctuary main>.statement{scroll-margin-top:60px}
+ .an-sanctuary main>.section{max-width:none;padding-inline:var(--an-land-pad);min-width:0}
+ .an-sanctuary main .section h2,.an-sanctuary main .statement h2{font-size:clamp(1.75rem,3.9vw,2.75rem);line-height:1.2;margin-bottom:12px}
+ .an-sanctuary main .section h3{font-size:clamp(1.08rem,2.4vw,1.55rem);line-height:1.3}
+ .an-sanctuary main .section p{font-size:clamp(.82rem,1.8vw,1rem);line-height:1.65}
+ .an-sanctuary main .eyebrow{font-size:10px;margin-bottom:9px;letter-spacing:.1em}
+ /* Keep the original smoke artwork intact and the copy within the short screen. */
+ .an-sanctuary .an-opening .anp-hero-run.anp-scroll-film{height:auto;min-height:0}
+ .an-sanctuary .an-opening .anp-hero,.an-sanctuary .an-opening .anp-scroll-film .anp-hero{position:relative;top:0;min-height:max(310px,calc(100svh - 52px));height:auto;padding:22px var(--an-land-pad) 28px;align-items:center}
+ .an-sanctuary .an-opening .anp-hero-copy,.an-sanctuary .an-opening .anp-scroll-film .anp-hero-copy{width:46%;max-width:none;transform:none;opacity:1}
+ .an-sanctuary .an-opening .anp-hero h1,html:lang(zh) .an-sanctuary .an-opening .anp-hero h1,html:lang(ru) .an-sanctuary .an-opening .anp-hero h1{font-size:clamp(2rem,5.2vw,3.35rem);line-height:1.1;letter-spacing:.025em}
+ html:lang(zh) .an-sanctuary .an-opening .anp-hero h1 br{display:block}
+ .an-sanctuary .an-opening .anp-hero .anp-label{font-size:10px;margin-bottom:9px;letter-spacing:.09em}
+ .an-sanctuary .an-opening .anp-hero .anp-intro{font-size:14px;line-height:1.55;margin:12px 0 5px}
+ .an-sanctuary .an-opening .anp-hero .anp-quiet{font-size:12px;min-height:40px}
+ .an-sanctuary .an-opening .anp-hero-art,.an-sanctuary .an-opening .anp-scroll-film .anp-hero-art{transform:none}
+ .an-sanctuary .an-opening .anp-hero-art>img,.an-sanctuary .an-opening .anp-hero-art>.anp-smoke-loop{position:absolute;inset:0 0 0 auto;width:56%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:65% 100%;mask-image:none;-webkit-mask-image:none}
+ .an-sanctuary .an-opening .anp-hero::after{background:linear-gradient(90deg,#181914 0%,#181914f5 29%,#18191454 49%,transparent 68%)}
+ .an-sanctuary .an-opening .anp-thread{display:none}
+ /* A single clean baseline per image group. Preserve the square label artwork and full gift box. */
+ .an-sanctuary main>#maison.an-brief-brand{padding:38px var(--an-land-pad) 34px}
+ .an-sanctuary #maison.an-brief-brand::before{height:24px;margin-bottom:14px}
+ .an-sanctuary #maison.an-brief-brand h2{font-size:clamp(2rem,4.7vw,3.25rem);margin:8px auto 10px}
+ .an-sanctuary #maison.an-brief-brand p{font-size:14px}
+ .an-sanctuary main>#material.an-process-summary{padding:38px var(--an-land-pad) 42px;max-width:none}
+ .an-sanctuary #material .an-process-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--an-land-gap);align-items:start}
+ .an-sanctuary #material .an-process-card{margin:0!important;min-width:0}
+ .an-sanctuary #material .an-compact-photo{width:100%;aspect-ratio:3/2;margin:0;overflow:hidden}
+ .an-sanctuary #material .an-compact-photo img{width:100%;height:100%;object-fit:cover}
+ .an-sanctuary #material .an-process-card h3{margin:12px 0 5px}
+ .an-sanctuary #material .an-process-card p{font-size:14px}
+ .an-sanctuary #material .an-process-steps{margin-top:22px}
+ .an-sanctuary main>#incense.an-launch{padding:36px var(--an-land-pad) 44px;max-width:none}
+ .an-sanctuary #incense .launch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--an-land-gap);margin:22px 0 0;overflow:visible;scroll-snap-type:none}
+ .an-sanctuary #incense .launch-card .launch-media{aspect-ratio:1/1;width:100%;height:auto;overflow:hidden}
+ .an-sanctuary #incense .launch-card .launch-media img{object-fit:contain}
+ .an-sanctuary #incense .launch-card .launch-title{font-size:clamp(1.15rem,2.75vw,1.7rem);margin-top:12px}
+ .an-sanctuary #incense .launch-card .launch-type{font-size:12px;line-height:1.5}
+ .an-sanctuary #incense .launch-note{margin-top:18px}
+ .an-sanctuary main>#collection.section{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:var(--an-land-gap);padding:42px var(--an-land-pad)}
+ .an-sanctuary main>#collection .visual{aspect-ratio:4/3;min-height:0;margin:0;width:100%}
+ .an-sanctuary main>#collection .copy h2{font-size:clamp(1.8rem,3.8vw,2.6rem)}
+ .an-sanctuary main>#objects.section{padding:38px var(--an-land-pad) 35px}
+ .an-sanctuary #objects .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--an-land-gap);align-items:start;margin-top:20px}
+ .an-sanctuary #objects .grid article{min-width:0;margin:0;padding:0}
+ .an-sanctuary #objects .grid article .object-photo{aspect-ratio:4/3;width:100%;height:auto!important;object-fit:cover!important;margin:0}
+ .an-sanctuary #objects .grid h3{margin:12px 0 6px}
+ .an-sanctuary main>#quality.section{padding:30px var(--an-land-pad) 36px}
+ .an-sanctuary main>#an-journal-tags.section{padding:20px var(--an-land-pad) 36px}
+ .an-sanctuary main>#four.section{padding:35px var(--an-land-pad) 30px}
+ .an-sanctuary #four .ritual-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:clamp(10px,1.8vw,22px);margin-top:20px}
+ .an-sanctuary #four .ritual-grid article{min-width:0;padding:0;margin:0}
+ .an-sanctuary #four .ritual-photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:8px}
+ .an-sanctuary #four .ritual-grid p{font-size:12px;line-height:1.5}
+ .an-sanctuary .an-opening.an-ritual-coda{padding:0 var(--an-land-pad) 36px}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:var(--an-land-gap);padding:24px 4vw}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-copy{grid-column:1;grid-row:1;padding:0}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-copy h2{font-size:clamp(1.6rem,3.6vw,2.4rem)}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media{grid-column:2;grid-row:1;width:100%;aspect-ratio:16/9;margin:0}
+ .an-sanctuary main>#ritual.section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:var(--an-land-gap);padding:28px var(--an-land-pad) 36px}
+ .an-sanctuary main>#ritual .visual{width:100%;aspect-ratio:3/2;min-height:0;margin:0}
+ .an-sanctuary main>#dialogue.section{padding:38px var(--an-land-pad) 42px}
+ .an-sanctuary #dialogue .lifestyle-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--an-land-gap);margin-top:20px}
+ .an-sanctuary #dialogue .lifestyle-strip img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+ .an-sanctuary #dialogue .inquiry{margin-block-start:32px}
+ .an-sanctuary main>#brand-closing.statement{padding:46px var(--an-land-pad) 58px}
+ .an-sanctuary #brand-closing::after{height:24px;margin-top:18px}
+ .an-sanctuary footer.foot{padding:28px var(--an-land-pad) 48px}
+ /* Landscape product details: one square gallery next to the product information. */
+ .an-product .an-p-head,.an-product .an-p-wrap{width:calc(100% - 11vw);max-width:100%;min-width:0}
+ .an-product .an-p-head{min-height:52px}
+ .an-product .an-p-wrap{margin-top:18px}
+ .an-product .an-p-back{margin-bottom:12px}
+ .an-product .an-p-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(16px,4vw,40px)}
+ .an-product .an-p-view{width:100%;height:auto;aspect-ratio:1/1}
+ .an-product .an-p-copy{padding:3px 0 0}
+ .an-product .an-p-copy h1{font-size:clamp(1.8rem,4.7vw,2.75rem)}
+ .an-product .an-p-copy p{font-size:14px;line-height:1.6}
+ .an-product .an-p-thumbs{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;align-items:start}
+ .an-product .an-p-thumb{width:100%;aspect-ratio:1/1}
+ .an-product .an-p-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px;padding-top:22px}
+ .an-product .an-p-zoom img{max-height:calc(100svh - 22px);object-fit:contain}
+}
