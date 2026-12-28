@@ -266,3 +266,23 @@ html:lang(zh) .an-sanctuary main .section h2,html:lang(zh) .an-sanctuary main .s
  .an-sanctuary main>#collection.section>.visual{grid-column:1;grid-row:1;min-width:0}
  .an-sanctuary main>#collection.section>.copy{grid-column:2;grid-row:1;min-width:0}
 }
+
+/* Edge-to-edge incense & guqin: the video and its animated-image fallback
+   share a full-bleed frame, with text padding applied solely to the copy. */
+.an-sanctuary .an-opening.an-ritual-coda #intro-ritual{padding:0;gap:0;align-items:stretch;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);overflow:hidden}
+.an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-copy{padding:clamp(23px,4.5vw,70px);align-self:center;min-width:0}
+.an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media{position:relative;width:100%;aspect-ratio:890/512;min-width:0;margin:0;align-self:stretch;justify-self:stretch;overflow:hidden;mask-image:none;-webkit-mask-image:none}
+.an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media>img,.an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media>.anp-ritual-motion{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+@media(max-width:760px){
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual{display:flex;flex-direction:column;padding:0;gap:0}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media{width:100%;aspect-ratio:890/512;flex:none}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-copy{width:100%;padding:24px 6vw 32px}
+}
+@media(orientation:landscape) and (max-height:540px) and (min-width:600px) and (max-width:1100px){
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);padding:0;gap:0;align-items:stretch}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media{grid-column:2;grid-row:1;width:100%;aspect-ratio:890/512;margin:0;align-self:stretch}
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-copy{grid-column:1;grid-row:1;padding:clamp(16px,3.8vw,38px);align-self:center}
+}
+@media(prefers-reduced-motion:reduce){
+ .an-sanctuary .an-opening.an-ritual-coda #intro-ritual .anp-ritual-media>.anp-ritual-motion{display:none}
+}
