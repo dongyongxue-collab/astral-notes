@@ -1,5 +1,5 @@
 (()=>{const g=document.querySelector('.anp-grain'),r=matchMedia('(prefers-reduced-motion: reduce)');if(!g)return;let frame=0,on=false;
-function show(){frame=0;if(r.matches||!on){g.classList.remove('anp-depth-on');g.removeAttribute('style');return}const p=Math.max(0,Math.min(1,(innerHeight*.88-g.getBoundingClientRect().top)/(innerHeight*.8)));g.classList.add('anp-depth-on');g.style.setProperty('--zoom',(1.03+p*.22).toFixed(3));g.style.setProperty('--move',(-p*6).toFixed(2)+'px')}
+function show(){frame=0;if(r.matches||!on){g.classList.remove('anp-depth-on');g.removeAttribute('style');return}const p=Math.max(0,Math.min(1,(innerHeight*.88-g.getBoundingClientRect().top)/(innerHeight*.8)));g.classList.add('anp-depth-on');g.style.setProperty('--zoom',(1.008+p*.022).toFixed(3));g.style.setProperty('--move',(-p*3).toFixed(2)+'px')}
 function queue(){if(!frame)frame=requestAnimationFrame(show)}if('IntersectionObserver'in window){new IntersectionObserver(e=>{on=e[0].isIntersecting;queue()}).observe(g);addEventListener('scroll',()=>{if(on)queue()},{passive:true});addEventListener('resize',queue,{passive:true});r.addEventListener?.('change',queue)}
 })();
 (()=>{const v=document.querySelector('.anp-smoke-loop');if(!v)return;
@@ -22,7 +22,7 @@ function draw(){f=0;
  rail.classList.add('anp-scroll-film');
  const b=rail.getBoundingClientRect(),p=cap((head.offsetHeight-b.top)/Math.max(1,b.height-hero.offsetHeight)),s=small.matches;
  const zoom=p*(2-p), copy=cap(p*1.09);
- const vars={'--film-x':(p*(s?17:39)).toFixed(2)+'px','--film-y':(-p*(s?20:32)).toFixed(2)+'px','--film-scale':(1+zoom*(s?.17:.145)).toFixed(4),'--film-copy':(-copy*(s?76:96)).toFixed(2)+'px','--film-ink':(1-cap((p-.19)/.7)*.86).toFixed(3),'--film-cue':(1-cap(p/.32)).toFixed(3)};
+ const vars={'--film-x':(p*(s?3:12)).toFixed(2)+'px','--film-y':(-p*(s?4:12)).toFixed(2)+'px','--film-scale':(1+zoom*(s?.012:.03)).toFixed(4),'--film-copy':(-copy*(s?8:20)).toFixed(2)+'px','--film-ink':(1-cap((p-.19)/.7)*.12).toFixed(3),'--film-cue':(1-cap(p/.32)).toFixed(3)};
  for(const k in vars)hero.style.setProperty(k,vars[k]);
 }
 function q(){if(!f)f=requestAnimationFrame(draw)}
