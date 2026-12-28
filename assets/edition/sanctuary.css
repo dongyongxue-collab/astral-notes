@@ -246,3 +246,13 @@ html:lang(zh) .an-sanctuary main .section h2,html:lang(zh) .an-sanctuary main .s
  .an-product .an-p-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px;padding-top:22px}
  .an-product .an-p-zoom img{max-height:calc(100svh - 22px);object-fit:contain}
 }
+
+/* Discreet brand-family lockups: the real marks, not plain external-link lists. */
+.an-sanctuary footer.foot .an-brand-family{width:100%;border-top:1px solid #cdbfa98c;padding:18px 0 6px;margin:1px 0 0}
+.an-sanctuary .an-brand-family-title{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#7c6649;margin:0 0 12px;line-height:1.5}
+.an-sanctuary .an-brand-family-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;max-width:510px}
+.an-sanctuary footer.foot .an-brand-family-links a{display:flex;align-items:center;min-width:0;min-height:48px;gap:10px;text-decoration:none;color:#504538;font-size:12px;font-weight:500;line-height:1.4;transition:color .35s var(--an-ease)}
+.an-sanctuary footer.foot .an-brand-family-links a:hover{color:#8a6e43}
+.an-sanctuary .an-brand-family-links img{width:40px;height:40px;flex:0 0 40px;object-fit:contain;border-radius:50%;display:block}
+.an-sanctuary .an-brand-family-links span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:420px){.an-sanctuary .an-brand-family-links{gap:8px 12px}.an-sanctuary footer.foot .an-brand-family-links a{font-size:11px;gap:7px}.an-sanctuary .an-brand-family-links img{width:35px;height:35px;flex-basis:35px}}
