@@ -6,3 +6,9 @@
 /* Discreet production credit inside the existing playback label. */
 .an-sound .an-status{text-align:center;line-height:1.35}
 .an-sound .an-status::after{content:'Original music by YUN H AI SOUND LAB';display:block;margin-top:4px;font-size:9px;letter-spacing:.035em;line-height:1.35;color:#cbb793;font-weight:400}
+
+/* Lightweight glass controls; collapsing must dismiss the entire caption, including focus/hover. */
+.an-sanctuary .an-sound{background:rgba(28,29,24,.64);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.an-sound .an-status{background:rgba(32,34,30,.67);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#f1dbac;max-width:min(300px,calc(100vw - 28px));box-sizing:border-box;white-space:normal;width:max-content;overflow-wrap:break-word}
+.an-sound .an-status::after{color:#e7d5b2}
+.an-sound[data-collapsed=true] .an-status{opacity:0!important;visibility:hidden!important}
